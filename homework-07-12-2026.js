@@ -80,3 +80,17 @@ const numRounded = Math.round(num*100)/100;
 const stringNum = String(numRounded);
 console.log(numRounded);
 console.log(stringNum);
+
+//task-04
+//Задание:
+//Объявите переменную с let, присвойте ей значение, а затем измените его.
+//Объявите переменную с var и переинициализируйте ее.
+
+let num1 = 1;
+console.log(num1);
+num1 = 2;
+console.log(num1);
+var num2 = 1;
+console.log(num2);
+var num2 = 2;
+console.log(num2);
