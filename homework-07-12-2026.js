@@ -67,6 +67,16 @@ const strUp = str.toUpperCase();
 const strDown = str.toLowerCase();
 const strReplace = str.replace("Basics", "Fundamentals");
 console.log(str.length);
-console.log(strUp);
-console.log(strDown);
-console.log(strReplace);
+
+//task-03
+//3. Методы чисел (Number)
+//Задание:
+//Дано число 123.456789.
+//Округлите его до 2 знаков после запятой.
+//Преобразуйте его в строку
+
+const num = 123.456789;
+const numRounded = Math.round(num*100)/100;
+const stringNum = String(numRounded);
+console.log(numRounded);
+console.log(stringNum);
