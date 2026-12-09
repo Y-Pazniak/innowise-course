@@ -104,7 +104,26 @@ console.log(5 == "5"); //without types checking - not recommended
 console.log(5 === "5"); //with types checking - recommended
 console.log(10 > 5);
 console.log(10 > "5"); //also without types checkin
-console.log("10" > "5");
+console.log("10" > "5"); //wtf
 console.log(3 < 1);
 
 
+//task-06
+//6. Условные операторы (if...else)
+//Задание:
+//Напишите код, который проверяет, является ли число четным или нечетным.
+
+function isEven(num){
+    if(num % 2 === 0) {
+        return true;
+    } else {
+        return false; 
+    }
+}
+
+console.log("***");
+console.log(isEven(2));
+console.log(isEven(1));
+console.log(isEven(0));
+console.log(isEven(-1));
+console.log(isEven(-2));
