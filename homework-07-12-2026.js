@@ -94,3 +94,17 @@ var num2 = 1;
 console.log(num2);
 var num2 = 2;
 console.log(num2);
+
+//task-05
+//Задание:
+//Сравните числа 5 и "5" с помощью == и ===. Объясните разницу.
+//Проверьте, больше ли 10 чем 5 и меньше ли 3 чем 1.
+
+console.log(5 == "5"); //without types checking - not recommended
+console.log(5 === "5"); //with types checking - recommended
+console.log(10 > 5);
+console.log(10 > "5"); //also without types checkin
+console.log("10" > "5");
+console.log(3 < 1);
+
+
