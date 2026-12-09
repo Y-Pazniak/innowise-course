@@ -253,6 +253,17 @@ for(let i = 1; i < 101; i++) {
         console.log("Buzz");
     } else {
         console.log(i);
-    }
-    
+    }    
 }
+
+//task-15
+//Задание:
+//Преобразуйте строку "123" в число и число 456 в строку.
+
+const s2 = "123";
+const num3 = Number(s2);
+console.log(typeof num3);
+
+const num4 = 456;
+const s3 = String(num4);
+console.log(typeof s3);
