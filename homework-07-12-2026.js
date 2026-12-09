@@ -205,3 +205,14 @@ console.log(user);
 for(let i = 1; i < 11; i++){
     console.log(i);
 }
+
+//task-11
+//Задание:
+//Выведите числа от 10 до 1 в обратном порядке с помощью while.
+
+console.log("***");
+let count = 10;
+while(count > 0) {
+    console.log(count);
+    count--;
+}
