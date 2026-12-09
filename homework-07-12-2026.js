@@ -127,3 +127,39 @@ console.log(isEven(1));
 console.log(isEven(0));
 console.log(isEven(-1));
 console.log(isEven(-2));
+
+//task-07
+//7. Логические операторы (&&, ||, !)
+//Задание:
+//Проверьте, что число находится в диапазоне от 10 до 20.
+//Проверьте, что строка не пустая и ее длина больше 5.
+
+function checkNumber(num){
+    if(num <= 20 && num >= 10) {
+        return true;
+    } else {
+        return false; 
+    }
+}
+
+function checkString(str){
+    if(str !== "" && str.length > 5) {
+        return true;
+    } else {
+        return false; 
+    }
+}
+
+console.log("***");
+console.log(checkNumber(9));
+console.log(checkNumber(10));
+console.log(checkNumber(11));
+console.log(checkNumber(19));
+console.log(checkNumber(20));
+console.log(checkNumber(21));
+
+console.log("***");
+console.log(checkString(""));
+console.log(checkString("a"));
+console.log(checkString("abcde"));
+console.log(checkString("abcdef"));
