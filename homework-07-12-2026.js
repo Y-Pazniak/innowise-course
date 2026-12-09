@@ -163,3 +163,19 @@ console.log(checkString(""));
 console.log(checkString("a"));
 console.log(checkString("abcde"));
 console.log(checkString("abcdef"));
+
+//task-08
+//8. Массивы (создание и методы)
+//Задание:
+//Создайте массив [1, 2, 3, 4, 5].
+//Добавьте элемент в конец и удалите первый элемент.
+//Найдите индекс числа 3.
+
+console.log("***");
+const arr = [1, 2, 3, 4, 5];
+console.log(arr);
+arr.push(6);
+console.log(arr);
+arr.shift();
+console.log(arr);
+console.log(arr.indexOf(3));
