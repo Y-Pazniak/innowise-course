@@ -216,3 +216,27 @@ while(count > 0) {
     console.log(count);
     count--;
 }
+
+//task-12
+//Задание:
+//Дан массив ["apple", "banana", "cherry"].
+//Выведите каждый элемент в консоль с помощью цикла.
+
+console.log("***");
+const arrFruits = ["apple", "banana", "cherry"];
+for(let i = 0; i < arrFruits.length; i++){
+    console.log(arrFruits[i]);
+}
+
+//task-13
+//Задание:
+//Дан объект { name: "John", age: 25, city: "New York" }.
+//Выведите все его ключи и значения.
+
+console.log("***");
+const john = { 
+    name: "John", 
+    age: 25, 
+    city: "New York" 
+}
+console.log(Object.entries(john));
