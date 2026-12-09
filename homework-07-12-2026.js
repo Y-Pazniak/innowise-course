@@ -32,25 +32,41 @@ const cobj = {
     type: "object"
 };
 
-console.log("var: " + vnm);
-console.log("var: " + vst);
-console.log("var: " + vbl);
-console.log("var: " + vnl);
-console.log("var: " + vundf);
-console.log("var: " + vobj);
+console.log(vnm);
+console.log(vst);
+console.log(vbl);
+console.log(vnl);
+console.log(vundf);
+console.log(vobj);
 console.log("***");
 
-console.log("let: " + lnm);
-console.log("let: " + lst);
-console.log("let: " + lbl);
-console.log("let: " + lnl);
-console.log("let: " + lundf);
-console.log("let: " + lobj);
+console.log(lnm);
+console.log(lst);
+console.log(lbl);
+console.log(lnl);
+console.log(lundf);
+console.log(lobj);
 console.log("***");
 
-console.log("const: " + cnm);
-console.log("const: " + cst);
-console.log("const: " + cbl);
-console.log("const: " + cnl);
-console.log("const: " + cundf);
-console.log("const: " + cobj);
+console.log(cnm);
+console.log(cst);
+console.log(cbl);
+console.log(cnl);
+console.log(cundf);
+console.log(cobj);
+
+//task-02
+//Задание:
+//Создайте строку "JavaScript Basics".
+//Выведите ее длину.
+//Переведите ее в верхний и нижний регистр.
+//Вырежьте слово "Basics" и замените его на "Fundamentals".
+
+const str = "JavaScript Basics";
+const strUp = str.toUpperCase();
+const strDown = str.toLowerCase();
+const strReplace = str.replace("Basics", "Fundamentals");
+console.log(str.length);
+console.log(strUp);
+console.log(strDown);
+console.log(strReplace);
