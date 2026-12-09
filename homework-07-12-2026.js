@@ -179,3 +179,20 @@ console.log(arr);
 arr.shift();
 console.log(arr);
 console.log(arr.indexOf(3));
+
+//task-09
+//9. Объекты (создание и доступ к свойствам)
+//Задание:
+//Создайте объект user с полями(ключами) name, age, isAdmin.
+//Измените возраст и добавьте новое поле email.
+
+console.log("***")
+const user = {
+    name: "User",
+    age: 20,
+    isAdmin: true
+};
+console.log(user);
+user.age = 21;
+user.email = "super-user@gmail.com";
+console.log(user);
