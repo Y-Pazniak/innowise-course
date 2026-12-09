@@ -196,3 +196,12 @@ console.log(user);
 user.age = 21;
 user.email = "super-user@gmail.com";
 console.log(user);
+
+//task-10
+//10. Цикл for
+//Задание:
+//Выведите все числа от 1 до 10 с помощью цикла for.
+
+for(let i = 1; i < 11; i++){
+    console.log(i);
+}
