@@ -289,6 +289,20 @@ const arrMergeResult = [...arrMerge1, ...arrMerge2];
 console.log("***");
 console.log(arrMergeResult);
 
-arrMerge1.concat(arrMerge2);
-console.log(arrMergeResult);
+//task-18
+//Задание:
+//Напишите код, который находит наибольшее из трех чисел в массиве [1,11,5].
 
+function printMax(arr) {
+    let max = -Number.MAX_VALUE;
+
+    for(let i = 0; i < arr.length; i++){
+        const local = arr[i];
+        if (local > max) {
+            max = local; 
+        }
+    }
+    console.log("max: " + max);
+}
+console.log("***");
+printMax([1,11,5]);
