@@ -277,3 +277,18 @@ console.log(typeof s3);
 console.log("***");
 const arr1 = [10, 20, 30, 40, 50];
 console.log(arr1.includes(30));
+
+//task-17
+//Задание:
+//Объедините два массива [1, 2, 3] и [4, 5, 6] в один.
+
+const arrMerge1 = [1, 2, 3];
+const arrMerge2 = [4, 5, 6];
+
+const arrMergeResult = [...arrMerge1, ...arrMerge2];
+console.log("***");
+console.log(arrMergeResult);
+
+arrMerge1.concat(arrMerge2);
+console.log(arrMergeResult);
+
